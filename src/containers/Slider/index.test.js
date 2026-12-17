@@ -41,4 +41,18 @@ describe("When slider is created", () => {
       "Oeuvre à la coopération entre le secteur public et le privé."
     );
   });
+
+  // TODO(human): vérifier que les cartes sont affichées par date décroissante
+  // (la plus récente en premier), pas seulement qu'un texte existe
+  it("displays the cards sorted by date, most recent first", async () => {
+    window.console.error = jest.fn();
+    api.loadData = jest.fn().mockReturnValue(data);
+    render(
+        <DataProvider>
+          <Slider />
+        </DataProvider>
+    )
+    const texte=(await screen.findAllByRole("heading")).map((item) => item.textContent);
+    expect(texte).toEqual(["World Gaming Day","World economic forum","World Farming Day"])
+  });
 });
