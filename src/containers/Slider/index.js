@@ -12,7 +12,6 @@ const Slider = () => {
     new Date(evtA.date) > new Date(evtB.date) ? -1 : 1
   );
   const nextCard = () => {
-    // TODO(human): revenir à la première carte après la dernière, sans carte vide
     setTimeout(
       () => setIndex(index < byDateDesc.length-1 ? index + 1 : 0),
       5000
