@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "create-react-app",
+  "installCommand": "CYPRESS_INSTALL_BINARY=0 yarn install",
+  "buildCommand": "CI=true yarn test --watchAll=false && yarn build",
+  "outputDirectory": "build"
+}
