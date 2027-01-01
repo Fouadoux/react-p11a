@@ -29,3 +29,6 @@ yarn-error.log*
 # Cypress artifacts
 cypress/videos/
 cypress/screenshots/
+
+# Personal notes
+mesDocs/
